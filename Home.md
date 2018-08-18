@@ -6,9 +6,21 @@ spurceX is the one-stop shop solution for all students and teachers. It strives 
 
 sourceX is a stand-alone application to create data, as well as deploy content, onto web pages. It is client-centered and facilitates client control to host files and documents.
 
+### _The 'X' in sourceX stands for_ anything. _We hope to expand sourceX to include other demographics and domains, not just students and teachers._
+
+<br>
 
 ![](https://github.com/apmwar/sourceX/blob/master/screenshots/index%201.png?raw=true)
 
+<br>
+
+![](https://github.com/apmwar/sourceX/blob/master/screenshots/index%202.png)
+
+<br>
+
+![](https://github.com/apmwar/sourceX/blob/master/screenshots/index%203.png)
+
+<br>
 
 # Technologies used
 
