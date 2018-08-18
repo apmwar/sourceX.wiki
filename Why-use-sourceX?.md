@@ -9,4 +9,4 @@
 * In sourceX, downloading of files or not is ultimately the student’s wish. He can **open the file directly within the browser** and study it at any time.
 
 
-### Hence, there are several merits of using sourceX.
+### These are some of the merits of using sourceX over other similar services.
