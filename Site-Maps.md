@@ -1,3 +1,5 @@
+Given below is the site map diagram for the three major components of sourceX.
+
 ## Home Page Sitemap
 ![](https://github.com/apmwar/sourceX/blob/master/sitemaps/Homepage%20Sitemap.png)
 
